@@ -32,9 +32,9 @@ const options = {
 const openApiSpec = swaggerJsdoc(options);
 
 function setupSwagger(app) {
-    app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(openApiSpec));
+    app.use('/openapi/v1/api-docs', swaggerUi.serve, swaggerUi.setup(openApiSpec));
 
-    app.get('/api-docs.json', (req, res) => {
+    app.get('/openapi/v1/api-docs.json', (req, res) => {
         res.setHeader('Content-Type', 'application/json');
         res.send(openApiSpec);
     });
