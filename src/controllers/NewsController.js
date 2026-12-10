@@ -6,7 +6,7 @@ const NewsController = {
     index: async (req, res) => {
 
         let page = req.query.page;
-        let limit = 3;
+        let limit = 4;
 
         
 

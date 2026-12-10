@@ -49,7 +49,7 @@ async function startServer() {
 
     app.listen(process.env.PORT, () => {
         console.log(`app is running on PORT ${process.env.PORT}`);
-        console.log(`Swagger UI: http://localhost:${process.env.PORT}/api-docs`)
+        console.log(`Swagger UI: http://localhost:${process.env.PORT}/openapi/v1/api-docs`)
     });
 }
 
